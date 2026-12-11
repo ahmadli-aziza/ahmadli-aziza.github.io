@@ -82,6 +82,26 @@
         <circle cx="9" cy="8" r="3" fill="none" stroke="currentColor" stroke-width="1.5"/>
         <path d="M3.5 20v-1.5a5.5 5.5 0 0 1 11 0V20Zm11-14.4a3 3 0 0 1 0 5.8m2 3.2a5.3 5.3 0 0 1 4 5.2V20h-3.2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
       </symbol>
+      <symbol id="travel-icon" viewBox="0 0 24 24">
+        <path d="m3 13 7-2 2-7 2 7 7 2-7 2-2 6-2-6Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.4"/>
+        <circle cx="12" cy="13" r="2" fill="none" stroke="currentColor" stroke-width="1.2"/>
+      </symbol>
+      <symbol id="vlog-icon" viewBox="0 0 24 24">
+        <rect x="3" y="6" width="13" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <path d="m16 10 5-3v10l-5-3zM8 10l4 2-4 2z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/>
+      </symbol>
+      <symbol id="music-icon" viewBox="0 0 24 24">
+        <path d="M10 18V5l10-2v13M10 8l10-2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+        <ellipse cx="7" cy="18" rx="3" ry="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <ellipse cx="17" cy="16" rx="3" ry="2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      </symbol>
+      <symbol id="journal-icon" viewBox="0 0 24 24">
+        <path d="M5 4h14v16H5zM8 4v16M11 8h5M11 12h5m-5 4h4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"/>
+      </symbol>
+      <symbol id="compass-icon" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.3"/>
+        <path d="m15.7 8.3-2.2 5.2-5.2 2.2 2.2-5.2zM12 1.5v2M12 20.5v2M1.5 12h2m17 0h2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3"/>
+      </symbol>
     </svg>
 
     <section class="journey-map" aria-labelledby="map-title">
@@ -248,11 +268,12 @@
                   <section class="skill-category" aria-labelledby="technical-skills-heading">
                     <h4 id="technical-skills-heading">
                       <svg aria-hidden="true"><use href="#code-icon"></use></svg>
-                      Technical Skills
+                      Technical &amp; Creative Skills
                     </h4>
                     <ul class="skill-list">
-                      <li>Microsoft Office Programs</li>
+                      <li>Microsoft Office</li>
                       <li>Python Programming</li>
+                      <li>Canva Design &amp; Editing</li>
                     </ul>
                   </section>
                   <section class="skill-category" aria-labelledby="personal-skills-heading">
@@ -295,19 +316,61 @@
                 </button>
               </h3>
               <div class="level-panel" id="level-panel-4" role="region" aria-labelledby="level-title-4" hidden>
-                <div class="story-layout">
-                  <div class="story-copy">
-                    <p class="story-intro">[Add activities and experiences beyond your coursework here.]</p>
-                    <dl class="story-facts">
-                      <div><dt>Dates</dt><dd>[Add relevant dates here.]</dd></div>
-                      <div><dt>Skills</dt><dd>[Add skills you developed here.]</dd></div>
-                      <div><dt>Achievements</dt><dd>[Add activities and achievements here.]</dd></div>
-                    </dl>
-                  </div>
-                  <div class="story-photo-placeholder" role="img" aria-label="Photo placeholder: add a relevant photo for this chapter">
-                    <span>Photo placeholder</span>
-                    <small>[Add a relevant photo for this chapter.]</small>
-                  </div>
+                <div class="beyond-academics">
+                  <section class="experience-card" aria-labelledby="ada-volunteering-heading">
+                    <p class="experience-date">Since 2025</p>
+                    <h4 id="ada-volunteering-heading">ADA University Volunteering</h4>
+                    <p class="experience-description">Volunteering at ADA University has given me opportunities to contribute to university events, welcome new students, and become more involved in campus life. My experience includes supporting the English Olympiad, welcoming newly admitted students, and assisting with the EPE exam and other university events.</p>
+                    <div class="experience-gallery" aria-label="ADA University volunteering photos">
+                      <figure class="experience-photo">
+                        <img src="assets/volunteering-ada-1.jpeg" alt="Aziza with a volunteer certificate at an ADA University event" loading="lazy" decoding="async">
+                        <figcaption>Volunteer recognition</figcaption>
+                      </figure>
+                      <figure class="experience-photo">
+                        <img src="assets/volunteering-ada-2.jpeg" alt="Aziza preparing event materials at an ADA University desk" loading="lazy" decoding="async">
+                        <figcaption>Campus event support</figcaption>
+                      </figure>
+                    </div>
+                  </section>
+
+                  <section class="experience-card conference-card" aria-labelledby="azeta-heading">
+                    <div class="experience-heading">
+                      <p class="experience-date">24–25 August 2026</p>
+                      <h4 id="azeta-heading">16th AzETA International Teachers Conference</h4>
+                      <p class="experience-location">ADA University</p>
+                    </div>
+                    <p class="conference-theme">
+                      <span>Conference theme</span>
+                      <span>Empowering English Language Teaching in the Age of AI</span>
+                    </p>
+                    <p class="experience-description">I volunteered at the 16th AzETA International Teachers Conference, focused on Empowering English Language Teaching in the Age of AI. The experience allowed me to contribute to an international educational event, connect with people, and gain a closer perspective on the role of AI in education.</p>
+                    <figure class="experience-photo conference-photo">
+                      <img src="assets/volunteering-azeta-conference.jpeg" alt="Aziza at the 16th AzETA International Teachers Conference" loading="lazy" decoding="async">
+                      <figcaption>16th AzETA International Teachers Conference</figcaption>
+                    </figure>
+                  </section>
+
+                  <section class="interest-section" aria-labelledby="personal-interests-heading">
+                    <h4 id="personal-interests-heading">Personal Interests</h4>
+                    <ul class="interest-grid">
+                      <li class="interest-card">
+                        <svg aria-hidden="true"><use href="#travel-icon"></use></svg>
+                        <span>Travelling</span>
+                      </li>
+                      <li class="interest-card">
+                        <svg aria-hidden="true"><use href="#vlog-icon"></use></svg>
+                        <span>Vlogging</span>
+                      </li>
+                      <li class="interest-card">
+                        <svg aria-hidden="true"><use href="#music-icon"></use></svg>
+                        <span>Listening to Music</span>
+                      </li>
+                      <li class="interest-card">
+                        <svg aria-hidden="true"><use href="#journal-icon"></use></svg>
+                        <span>Journaling</span>
+                      </li>
+                    </ul>
+                  </section>
                 </div>
                 <section class="level-quiz" aria-labelledby="question-4-label">
                   <p class="quiz-kicker">Unlock Level Five</p>
@@ -336,21 +399,21 @@
                 </button>
               </h3>
               <div class="level-panel" id="level-panel-5" role="region" aria-labelledby="level-title-5" hidden>
-                <div class="story-layout">
-                  <div class="story-copy">
-                    <p class="story-intro">[Add your future ambitions and next steps here.]</p>
-                    <dl class="story-facts">
-                      <div><dt>Dates</dt><dd>[Add relevant dates here.]</dd></div>
-                      <div><dt>Skills</dt><dd>[Add skills you hope to develop here.]</dd></div>
-                      <div><dt>Achievements</dt><dd>[Add future milestones as they happen.]</dd></div>
-                    </dl>
+                <div class="next-chapter">
+                  <div class="next-chapter-copy">
+                    <div class="next-chapter-heading">
+                      <svg aria-hidden="true"><use href="#compass-icon"></use></svg>
+                      <h4>Dream Big. Keep Exploring.</h4>
+                    </div>
+                    <p>I see my future as a journey of continuous learning, growth, and new opportunities. As a Computer Engineering student, I want to strengthen my technical knowledge, gain practical experience, and explore how technology can make a meaningful difference.</p>
+                    <p>I also hope to study abroad, experience different cultures, and build an international perspective. In the long run, I aspire to become a successful leader, take on meaningful challenges, and create something of my own.</p>
+                    <p>My journey is only beginning, and I am excited about everything that lies ahead.</p>
                   </div>
-                  <div class="story-photo-placeholder" role="img" aria-label="Photo placeholder: add a relevant photo for this chapter">
-                    <span>Photo placeholder</span>
-                    <small>[Add a relevant photo for this chapter.]</small>
-                  </div>
+                  <figure class="next-chapter-photo">
+                    <img src="assets/next-chapter-campus.jpeg" alt="Aziza seated on campus holding an identification card" loading="lazy" decoding="async">
+                    <figcaption>A moment at ADA University</figcaption>
+                  </figure>
                 </div>
-                <p class="journey-finale">You have reached the final chapter. Keep following your compass.</p>
               </div>
             </article>
           </li>
