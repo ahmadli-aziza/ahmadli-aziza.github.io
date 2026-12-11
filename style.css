@@ -664,6 +664,19 @@ a {
   grid-row: 1 / 3;
 }
 
+.projects-page .single-collage {
+  display: block;
+  aspect-ratio: 560 / 371;
+}
+
+.projects-page .single-collage img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
 .projects-page .collage-three img:nth-child(2),
 .projects-page .collage-three img:nth-child(3) {
   min-height: 0;
